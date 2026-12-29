@@ -21,11 +21,17 @@ summary{cursor:pointer;color:#6fd0bf;padding:6px 0}.clave{font-weight:600}
 table{border-collapse:collapse}td,th{border:1px solid #3d4245;padding:8px 12px;text-align:left}
 table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen td:nth-child(2){white-space:nowrap}table.resumen td,table.resumen th{padding:12px}thead th{background:#1f2a2a}
 @media(max-width:600px){table.resumen{font-size:15px}table.resumen td,table.resumen th{padding:8px 6px}}
+.practica{border:1px solid #3d4245;border-radius:6px;padding:12px 16px;margin:20px 0}
+.practica p{margin:0 0 4px}.practica div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
+.practica a,.repaso a{color:#6fd0bf;padding:8px 0}.practica span{min-width:170px}
+.repaso{margin:8px 0}.repaso a{margin-right:14px;white-space:nowrap}
+@media(max-width:600px){.practica span{flex-basis:100%;margin-top:6px}}
+:target{scroll-margin-top:16px}article:target h3{color:#6fd0bf}
 </style></head><body>
 <nav><a href="../">Axioma</a><a href="teoria.html" aria-current="page">Teoría</a><a href="ejercicios-propuestos.html">Ejercicios propuestos</a><a href="ejercicios-resueltos.html">Ejercicios resueltos</a></nav>
 <h1>Radicación: teoría</h1>
 <section id="t5">
-<h2>5. Radicación en $\mathbb{R}$</h2>
+<h2 id="raiz">5. Radicación en $\mathbb{R}$</h2>
 <p>Si $n$ es un entero positivo, entonces la raíz enésima de $a$ se define de la siguiente manera:</p>
 <div class="formula">$$\sqrt[n]{a}=b$$</div>
 <p>La expresión anterior quiere decir $b^n=a$, en caso de que el valor $n$ sea par, entonces $a\ge 0$ y $b\ge 0$.</p>
@@ -43,7 +49,11 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <p>El símbolo $\sqrt{\phantom{b}}$ se lee: “la raíz cuadrada de”.</p>
 <div class="formula">$$\sqrt{b}=\sqrt[2]{b}$$</div>
 </aside>
-<h3>5.1. Definición del exponente fraccionario</h3>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Con resolución</span><a href="ejercicios-resueltos.html#r13">Problema 13</a><a href="ejercicios-resueltos.html#r15">Problema 15</a></div>
+</div>
+<h3 id="exponente-fraccionario">5.1. Definición del exponente fraccionario</h3>
 <p>Sea</p>
 <div class="formula">$$a^{\frac{m}{n}}=\sqrt[n]{a^m}$$</div>
 <p>o en forma equivalente</p>
@@ -85,6 +95,11 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <li>$\sqrt[5]{1}=1$</li>
 </ul>
 </aside>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Con resolución</span><a href="ejercicios-resueltos.html#r4">Problema 4</a><a href="ejercicios-resueltos.html#r5">Problema 5</a><a href="ejercicios-resueltos.html#r16">Problema 16</a><a href="ejercicios-resueltos.html#r34">Problema 34</a></div>
+<div><span>Reto, solo con clave</span><a href="ejercicios-propuestos.html#p11">Ejercicio 11</a><a href="ejercicios-propuestos.html#p14">Ejercicio 14</a><a href="ejercicios-propuestos.html#p29">Ejercicio 29</a><a href="ejercicios-propuestos.html#p35">Ejercicio 35</a><a href="ejercicios-propuestos.html#p37">Ejercicio 37</a><a href="ejercicios-propuestos.html#p40">Ejercicio 40</a><a href="ejercicios-propuestos.html#p48">Ejercicio 48</a></div>
+</div>
 </section>
 
 <section id="t6">
@@ -141,7 +156,7 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 </ul>
 </aside>
 
-<h3>Propiedad 1</h3>
+<h3 id="propiedad-1">Propiedad 1</h3>
 <div class="formula">$$\sqrt[n]{a}\cdot\sqrt[n]{b}=\sqrt[n]{ab}$$</div>
 <p>La multiplicación de dos raíces enésimas de igual índice es igual a la raíz enésima de la multiplicación de los radicandos.</p>
 <h4>Ejemplos</h4>
@@ -154,7 +169,12 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <li>$\sqrt{8\cdot z}=\sqrt{8}\,\sqrt{z}$</li>
 </ul>
 
-<h3>Propiedad 2</h3>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Con resolución</span><a href="ejercicios-resueltos.html#r7">Problema 7 (b, c y d)</a></div>
+<div><span>Reto, solo con clave</span><a href="ejercicios-propuestos.html#p12">Ejercicio 12</a></div>
+</div>
+<h3 id="propiedad-2">Propiedad 2</h3>
 <div class="formula">$$\frac{\sqrt[n]{a}}{\sqrt[n]{b}}=\sqrt[n]{\frac{a}{b}}$$</div>
 <p>Para dividir radicales es necesario que tengan igual índice, así obtenemos un nuevo radical con el mismo índice y como radicando sería la división de los radicandos.</p>
 <h4>Ejemplos</h4>
@@ -166,7 +186,12 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <li>$\sqrt[4]{\dfrac{a^3}{b^7}}=\dfrac{\sqrt[4]{a^3}}{\sqrt[4]{b^7}}$</li>
 </ul>
 
-<h3>Propiedad 3</h3>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Con resolución</span><a href="ejercicios-resueltos.html#r22">Problema 22</a></div>
+<div><span>Reto, solo con clave</span><a href="ejercicios-propuestos.html#p10">Ejercicio 10</a><a href="ejercicios-propuestos.html#p49">Ejercicio 49</a></div>
+</div>
+<h3 id="propiedad-3">Propiedad 3</h3>
 <div class="formula">$$\sqrt[n]{\sqrt[m]{a}}=\sqrt[nm]{a}$$</div>
 <h4>Ejemplos</h4>
 <ul class="ejemplos">
@@ -183,7 +208,12 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 </ul>
 </aside>
 
-<h3>Propiedad 4</h3>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Con resolución</span><a href="ejercicios-resueltos.html#r14">Problema 14</a><a href="ejercicios-resueltos.html#r7">Problema 7 (e)</a></div>
+<div><span>Reto, solo con clave</span><a href="ejercicios-propuestos.html#p15">Ejercicio 15</a><a href="ejercicios-propuestos.html#p30">Ejercicio 30</a><a href="ejercicios-propuestos.html#p33">Ejercicio 33</a><a href="ejercicios-propuestos.html#p43">Ejercicio 43</a></div>
+</div>
+<h3 id="propiedad-4">Propiedad 4</h3>
 <div class="formula">$$\begin{aligned}\sqrt[n]{a^n}&amp;=a;&amp;&amp;\text{si } n \text{ es impar}\\ \sqrt[n]{a^n}&amp;=|a|;&amp;&amp;\text{si } n \text{ es par}\end{aligned}$$</div>
 <h4>Ejemplos</h4>
 <ul class="ejemplos">
@@ -199,7 +229,12 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <p>$5\ne 7$</p>
 </aside>
 
-<h3>Caso particular</h3>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Con resolución</span><a href="ejercicios-resueltos.html#r7">Problema 7 (a)</a></div>
+<div><span>Reto, solo con clave</span><a href="ejercicios-propuestos.html#p21">Ejercicio 21</a><a href="ejercicios-propuestos.html#p23">Ejercicio 23</a><a href="ejercicios-propuestos.html#p32">Ejercicio 32</a></div>
+</div>
+<h3 id="caso-particular">Caso particular</h3>
 <div class="formula">$$\sqrt[nk]{x^{mk}}=\sqrt[n]{x^m}$$</div>
 <p>Si $k$ es par, se considera $x\ge 0$.</p>
 <h4>Ejemplos</h4>
@@ -209,6 +244,10 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <li>$\sqrt[6]{x^{10}}=\sqrt[3]{x^5}$</li>
 <li>$\sqrt[20]{x^{32}}=\sqrt[5]{x^8}$</li>
 </ul>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Reto, solo con clave</span><a href="ejercicios-propuestos.html#p22">Ejercicio 22</a><a href="ejercicios-propuestos.html#p31">Ejercicio 31</a><a href="ejercicios-propuestos.html#p42">Ejercicio 42</a></div>
+</div>
 
 <aside class="nota"><strong>Importante</strong>
 <p><b>Situaciones particulares.</b></p>
@@ -261,7 +300,7 @@ $$\therefore\;\frac{\sqrt{x}\,\sqrt{x^3}}{x}+\frac{\sqrt[3]{x}\,\sqrt[3]{x^5}}{x
 <li>$2\sqrt[4]{3}=\sqrt[4]{2^4\cdot 3}=\sqrt[4]{16\cdot 3}=\sqrt[4]{48}$</li>
 <li>$x\sqrt[7]{x^3}=\sqrt[7]{x^7\cdot x^3}=\sqrt[7]{x^{10}}$</li>
 </ul>
-<aside class="nota"><strong>Importante</strong>
+<aside class="nota" id="radicales-semejantes"><strong>Importante</strong>
 <p><b>Radicales semejantes</b></p>
 $$\underbrace{\overbrace{2\sqrt[3]{4}\;;\;7\sqrt[3]{4}}^{\text{igual índice}}}_{\text{igual radicando}}$$
 <p>Los siguientes radicales no son semejantes.</p>
@@ -277,6 +316,12 @@ $$\overbrace{2\sqrt[3]{4}\;;\;2\sqrt[5]{4}}^{\text{diferentes índices}}$$
 <li>$16\sqrt[3]{2}-5\sqrt[3]{2}=11\sqrt[3]{2}$</li>
 </ul>
 </aside>
+
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Con resolución</span><a href="ejercicios-resueltos.html#r6">Problema 6</a></div>
+<div><span>Reto, solo con clave</span><a href="ejercicios-propuestos.html#p13">Ejercicio 13</a><a href="ejercicios-propuestos.html#p41">Ejercicio 41</a></div>
+</div>
 
 <article class="ej" id="a9">
 <h3>Aplicación 9</h3>
@@ -297,6 +342,10 @@ $$\sqrt{4x-5}=\sqrt{14-5}\;\to\;\sqrt{4x-5}=\sqrt{9}$$
 $$\therefore\;\sqrt{4x-5}=3$$
 </details>
 </article>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Con resolución</span><a href="ejercicios-resueltos.html#r35">Problema 35</a></div>
+</div>
 
 <article class="ej" id="a10">
 <h3>Aplicación 10</h3>
@@ -318,6 +367,10 @@ $$\left(\frac{1}{2}\right)^{\frac{1}{2}}=\left(\frac{1}{2}\right)^{2\cdot\frac{1
 $$\therefore\;x=4$$
 </details>
 </article>
+<div class="practica">
+<p><strong>Ya puedes intentar</strong></p>
+<div><span>Reto, solo con clave</span><a href="ejercicios-propuestos.html#p20">Ejercicio 20</a></div>
+</div>
 
 </section>
 
