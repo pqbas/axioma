@@ -1,24 +1,25 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#16181a">
 <title>Radicación · Teoría</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script>
 <style>
-body{font:18px/1.6 system-ui,sans-serif;color:#1c1c1c;background:#fff;max-width:760px;margin:0 auto;padding:24px 16px 80px}
-nav{display:flex;flex-wrap:wrap;gap:8px 20px;padding-bottom:12px;border-bottom:1px solid #ccc}
-nav a{color:#075e54}nav a[aria-current]{color:#1c1c1c;font-weight:600;text-decoration:none}
+body{font:18px/1.6 system-ui,sans-serif;color:#e6e6e3;background:#16181a;color-scheme:dark;max-width:760px;margin:0 auto;padding:24px 16px 80px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;padding-bottom:12px;border-bottom:1px solid #3d4245}
+nav a{color:#6fd0bf}nav a[aria-current]{color:#e6e6e3;font-weight:600;text-decoration:none}
 h1{font-size:30px;line-height:1.2}h2{font-size:24px;margin-top:48px}h3{font-size:19px;margin:28px 0 8px}h4{font-size:17px;margin:16px 0 4px}
-.ej{padding:4px 0 20px;border-bottom:1px solid #ddd}
+.ej{padding:4px 0 20px;border-bottom:1px solid #33383b}
 ol.alt{list-style:none;counter-reset:a;padding:0;display:flex;flex-wrap:wrap;gap:10px 32px}
 ol.alt li{counter-increment:a}ol.alt li::before{content:counter(a,upper-alpha) ") ";font-weight:600}
 ol.incisos{list-style-type:lower-alpha}li{margin:6px 0}
-summary{cursor:pointer;color:#075e54;padding:6px 0}.clave{font-weight:600}
-.nota,.aviso{background:#eef6f4;padding:12px 16px;border-radius:6px;margin:16px 0}.aviso{background:#fff3d6}
-.formula{border:1px solid #075e54;border-radius:6px;margin:12px 0}
+summary{cursor:pointer;color:#6fd0bf;padding:6px 0}.clave{font-weight:600}
+.nota,.aviso{background:#1f2a2a;padding:12px 16px;border-radius:6px;margin:16px 0}.aviso{background:#3a3018}
+.formula{border:1px solid #6fd0bf;border-radius:6px;margin:12px 0}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0}
-table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:8px 12px;text-align:left}
-table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen td:nth-child(2){white-space:nowrap}table.resumen td,table.resumen th{padding:12px}thead th{background:#eef6f4}
+table{border-collapse:collapse}td,th{border:1px solid #3d4245;padding:8px 12px;text-align:left}
+table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen td:nth-child(2){white-space:nowrap}table.resumen td,table.resumen th{padding:12px}thead th{background:#1f2a2a}
 @media(max-width:600px){table.resumen{font-size:15px}table.resumen td,table.resumen th{padding:8px 6px}}
 </style></head><body>
 <nav><a href="../">Axioma</a><a href="teoria.html" aria-current="page">Teoría</a><a href="ejercicios-propuestos.html">Ejercicios propuestos</a><a href="ejercicios-resueltos.html">Ejercicios resueltos</a></nav>
@@ -42,10 +43,6 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <p>El símbolo $\sqrt{\phantom{b}}$ se lee: “la raíz cuadrada de”.</p>
 <div class="formula">$$\sqrt{b}=\sqrt[2]{b}$$</div>
 </aside>
-<aside class="nota"><strong>Importante</strong>
-<p>El valor $\sqrt[3]{5}$, se lee: “la raíz cúbica de 5”.</p>
-</aside>
-
 <h3>5.1. Definición del exponente fraccionario</h3>
 <p>Sea</p>
 <div class="formula">$$a^{\frac{m}{n}}=\sqrt[n]{a^m}$$</div>
@@ -57,8 +54,7 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <ul class="ejemplos">
 <li>$\sqrt[5]{3}=3^{\frac{1}{5}}$</li>
 <li>$\sqrt[4]{x^7}=x^{\frac{7}{4}}$</li>
-<li>$\sqrt[9]{4}^{\,13}=x^{\frac{13}{9}}$
-<p class="aviso">Errata del libro. La base del segundo miembro debe ser $4$, es decir, $\sqrt[9]{4}^{\,13}=4^{\frac{13}{9}}$.</p></li>
+<li>$\sqrt[9]{4}^{\,13}=4^{\frac{13}{9}}$</li>
 <li>$\sqrt{x}=x^{\frac{1}{2}}$</li>
 <li>$\sqrt[3]{4}=4^{\frac{1}{3}}$</li>
 <li>$\sqrt[5]{\dfrac{1}{2}}=\left(\dfrac{1}{2}\right)^{\frac{1}{5}}$</li>
@@ -179,14 +175,10 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <li>$\sqrt{\sqrt[3]{\dfrac{2}{5}}}=\sqrt[2\cdot 3]{\dfrac{2}{5}}=\sqrt[6]{\dfrac{2}{5}}$</li>
 <li>$\sqrt{\sqrt{5}}=\sqrt[2\cdot 2]{5}=\sqrt[4]{5}$</li>
 </ul>
-<aside class="nota"><strong>Dato curioso</strong>
-<p>La sexta operación, la radicación, se expresa con $\sqrt{\phantom{b}}$. Este símbolo es una variante de la letra r, primera de la palabra latina <em>radix</em>, que significa raíz. Fue introducida por Christoph Rudolff en 1525.</p>
-</aside>
 <aside class="nota"><strong>Importante</strong>
 <ul class="ejemplos">
 <li>$\sqrt{8}=\sqrt{4\cdot 2}=\sqrt{4}\cdot\sqrt{2}=2\sqrt{2}$</li>
-<li>$\sqrt{48}=\sqrt{16\cdot 3}\;\sqrt{16}\cdot\sqrt{3}=4\sqrt{3}$
-<p class="aviso">Errata del libro. Falta un signo igual, debe ser $\sqrt{48}=\sqrt{16\cdot 3}=\sqrt{16}\cdot\sqrt{3}=4\sqrt{3}$.</p></li>
+<li>$\sqrt{48}=\sqrt{16\cdot 3}=\sqrt{16}\cdot\sqrt{3}=4\sqrt{3}$</li>
 <li>$\sqrt{72}=\sqrt{36\cdot 2}=\sqrt{36}\cdot\sqrt{2}=6\sqrt{2}$</li>
 </ul>
 </aside>
@@ -209,7 +201,7 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 
 <h3>Caso particular</h3>
 <div class="formula">$$\sqrt[nk]{x^{mk}}=\sqrt[n]{x^m}$$</div>
-<p class="aviso">El libro no indica la condición. Si $k$ es par, la igualdad se asegura solo para $x\ge 0$. Por ejemplo, $\sqrt[6]{x^{10}}=\sqrt[3]{x^5}$ falla con $x=-1$, porque da $1$ y $-1$.</p>
+<p>Si $k$ es par, se considera $x\ge 0$.</p>
 <h4>Ejemplos</h4>
 <ul class="ejemplos">
 <li>$\sqrt[12]{x^9}=\sqrt[4]{x^3}$</li>
@@ -242,8 +234,7 @@ table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen t
 <ul class="ejemplos">
 <li>$\dfrac{1}{\sqrt{2}}=\dfrac{1}{\sqrt{2}}\cdot\dfrac{\sqrt{2}}{\sqrt{2}}=\dfrac{\sqrt{2}}{\sqrt{2}^{\,2}}=\dfrac{\sqrt{2}}{2}$</li>
 <li>$\dfrac{3}{\sqrt{5}}=\dfrac{3}{\sqrt{5}}\cdot\dfrac{\sqrt{5}}{\sqrt{5}}=\dfrac{3\sqrt{5}}{\sqrt{5}^{\,2}}=\dfrac{3\sqrt{5}}{5}$</li>
-<li>$\dfrac{6}{\sqrt{3}}=\dfrac{6}{\sqrt{3}}\cdot\dfrac{\sqrt{3}}{\sqrt{3}}=\dfrac{6\sqrt{3}}{\sqrt{3}^{\,2}}=\dfrac{6\sqrt{3}}{3}$<br>$2\sqrt{3}$
-<p class="aviso">Errata del libro. Falta el signo igual antes del resultado, debe ser $\dfrac{6\sqrt{3}}{3}=2\sqrt{3}$.</p></li>
+<li>$\dfrac{6}{\sqrt{3}}=\dfrac{6}{\sqrt{3}}\cdot\dfrac{\sqrt{3}}{\sqrt{3}}=\dfrac{6\sqrt{3}}{\sqrt{3}^{\,2}}=\dfrac{6\sqrt{3}}{3}=2\sqrt{3}$</li>
 </ul>
 </aside>
 
@@ -261,31 +252,14 @@ $$\therefore\;\frac{\sqrt{x}\,\sqrt{x^3}}{x}+\frac{\sqrt[3]{x}\,\sqrt[3]{x^5}}{x
 </details>
 </article>
 
-<h3>6.1. Otras propiedades</h3>
-<p class="aviso">El libro no indica condiciones para estas propiedades. Para asegurar las igualdades con índices pares, y para que la solución de la propiedad c sea única, se toman bases positivas.</p>
-<p><b>a.</b></p>
+<h3>6.1. Introducir un factor en la raíz</h3>
 <div class="formula">$$a\sqrt[n]{b}=\sqrt[n]{a^n b}$$</div>
+<p>Si $n$ es par, se considera $a\ge 0$ y $b\ge 0$.</p>
 <h4>Ejemplos</h4>
 <ul class="ejemplos">
 <li>$3\sqrt[4]{x}=\sqrt[4]{3^4\cdot x}=\sqrt[4]{81x}$</li>
 <li>$2\sqrt[4]{3}=\sqrt[4]{2^4\cdot 3}=\sqrt[4]{16\cdot 3}=\sqrt[4]{48}$</li>
 <li>$x\sqrt[7]{x^3}=\sqrt[7]{x^7\cdot x^3}=\sqrt[7]{x^{10}}$</li>
-</ul>
-<p><b>b.</b></p>
-<div class="formula">$$\sqrt[m]{x^a\,\sqrt[n]{x^b\,\sqrt[p]{x^c}}}=\sqrt[mnp]{x^{(an+b)p+c}}$$</div>
-<p>(En el libro, unos arcos sobre el radical indican el orden de las operaciones con los exponentes y los índices: $\times$, $+$, $\times$, $+$).</p>
-<h4>Ejemplos</h4>
-<ul class="ejemplos">
-<li>$\sqrt[3]{x^2\,\sqrt[5]{x^4\,\sqrt[3]{x^7}}}=\sqrt[3\cdot 5\cdot 3]{x^{(2\cdot 5+4)3+7}}=\sqrt[45]{x^{49}}$</li>
-<li>$\sqrt[5]{x^2\,\sqrt[3]{x^{11}}}=\sqrt[5\cdot 3]{x^{2\cdot 3+11}}=\sqrt[15]{x^{17}}$</li>
-</ul>
-<p><b>c.</b></p>
-<div class="formula">$$x^{x^{x^{\cdot^{\cdot^{\cdot^{x^n}}}}}}=n\;\to\;x=\sqrt[n]{n}$$</div>
-<h4>Ejemplos</h4>
-<ul class="ejemplos">
-<li>$x^{x^{x^5}}=5\;\to\;x=\sqrt[5]{5}$</li>
-<li>$x^{x^6}=6\;\to\;x=\sqrt[6]{6}$</li>
-<li>$x^{x^{x^{x^{x^{12}}}}}=12\;\to\;x=\sqrt[12]{12}$</li>
 </ul>
 <aside class="nota"><strong>Importante</strong>
 <p><b>Radicales semejantes</b></p>
@@ -336,22 +310,15 @@ $$x^{-\frac{2}{x}}=\frac{1}{2}$$
 $$\left(x^{-\frac{\cancel{2}}{x}}\right)^{\frac{1}{\cancel{2}}}=\left(\frac{1}{2}\right)^{\frac{1}{2}}$$
 $$x^{-\frac{1}{x}}=\left(\frac{1}{2}\right)^{\frac{1}{2}}$$
 $$\left(\frac{1}{x}\right)^{\frac{1}{x}}=\left(\frac{1}{2}\right)^{\frac{1}{2}}$$
-$$\frac{1}{x}=\frac{1}{2}$$
-$$\therefore\;x=2$$
-<p class="aviso">Error del libro. También cumple $x=4$, porque $4^{-\frac{2}{4}}=4^{-\frac{1}{2}}=\dfrac{1}{2}$. La ecuación equivale a $x^2=2^x$ para $x\gt 0$, cuyas soluciones enteras positivas son $2$ y $4$, así que el mayor valor es $4$, no $2$. El paso que pierde esa solución es igualar las bases, ya que $\left(\dfrac{1}{4}\right)^{\frac{1}{4}}=\left(\dfrac{1}{2}\right)^{\frac{1}{2}}$.</p>
+<p>Al igualar las bases, tenemos una solución.</p>
+$$\frac{1}{x}=\frac{1}{2}\;\rightarrow\;x=2$$
+<p>Además, el segundo miembro se puede escribir de otra forma.</p>
+$$\left(\frac{1}{2}\right)^{\frac{1}{2}}=\left(\frac{1}{2}\right)^{2\cdot\frac{1}{4}}=\left(\frac{1}{4}\right)^{\frac{1}{4}}\;\rightarrow\;x=4$$
+<p>Las soluciones enteras positivas son $2$ y $4$. Nos piden la mayor.</p>
+$$\therefore\;x=4$$
 </details>
 </article>
 
-<aside class="nota"><strong>Actividad recreativa</strong>
-<p>En el siguiente cuadrado mágico todos los números que aparecen son potencias de base 2. Escríbelos como potencia y comprueba que el producto de las filas, columnas y diagonales da lugar a un mismo número. ¿Cuál es el número? ¿Qué número debe aparecer en el lugar de la interrogación para que sea de verdad un cuadrado mágico multiplicativo?</p>
-<table>
-<tbody>
-<tr><td>$16$</td><td>$\dfrac{1}{2}$</td><td>$1$</td></tr>
-<tr><td>$\dfrac{1}{8}$</td><td>$2$</td><td>?</td></tr>
-<tr><td>$4$</td><td>$8$</td><td>$\dfrac{1}{4}$</td></tr>
-</tbody>
-</table>
-</aside>
 </section>
 
 <section id="resumen">
