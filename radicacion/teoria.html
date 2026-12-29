@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radicación · Teoría</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+<style>
+body{font:18px/1.6 system-ui,sans-serif;color:#1c1c1c;background:#fff;max-width:760px;margin:0 auto;padding:24px 16px 80px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;padding-bottom:12px;border-bottom:1px solid #ccc}
+nav a{color:#075e54}nav a[aria-current]{color:#1c1c1c;font-weight:600;text-decoration:none}
+h1{font-size:30px;line-height:1.2}h2{font-size:24px;margin-top:48px}h3{font-size:19px;margin:28px 0 8px}h4{font-size:17px;margin:16px 0 4px}
+.ej{padding:4px 0 20px;border-bottom:1px solid #ddd}
+ol.alt{list-style:none;counter-reset:a;padding:0;display:flex;flex-wrap:wrap;gap:10px 32px}
+ol.alt li{counter-increment:a}ol.alt li::before{content:counter(a,upper-alpha) ") ";font-weight:600}
+ol.incisos{list-style-type:lower-alpha}li{margin:6px 0}
+summary{cursor:pointer;color:#075e54;padding:6px 0}.clave{font-weight:600}
+.nota,.aviso{background:#eef6f4;padding:12px 16px;border-radius:6px;margin:16px 0}.aviso{background:#fff3d6}
+.formula{border:1px solid #075e54;border-radius:6px;margin:12px 0}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0}
+table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:8px 12px;text-align:left}
+table.resumen{width:100%}table.resumen .katex{white-space:nowrap}table.resumen td:nth-child(2){white-space:nowrap}table.resumen td,table.resumen th{padding:12px}thead th{background:#eef6f4}
+@media(max-width:600px){table.resumen{font-size:15px}table.resumen td,table.resumen th{padding:8px 6px}}
+</style></head><body>
+<nav><a href="../">Axioma</a><a href="teoria.html" aria-current="page">Teoría</a><a href="ejercicios-propuestos.html">Ejercicios propuestos</a><a href="ejercicios-resueltos.html">Ejercicios resueltos</a></nav>
+<h1>Radicación: teoría</h1>
+<section id="t5">
+<h2>5. Radicación en $\mathbb{R}$</h2>
+<p>Si $n$ es un entero positivo, entonces la raíz enésima de $a$ se define de la siguiente manera:</p>
+<div class="formula">$$\sqrt[n]{a}=b$$</div>
+<p>La expresión anterior quiere decir $b^n=a$, en caso de que el valor $n$ sea par, entonces $a\ge 0$ y $b\ge 0$.</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt{9}=3$, porque se cumple que $3^2=9$.</li>
+<li>$\sqrt[5]{32}=2$, porque se cumple que $2^5=32$.</li>
+<li>$\sqrt{16}=4$, porque se cumple que $4^2=16$.</li>
+<li>$\sqrt[4]{\dfrac{1}{16}}=\dfrac{1}{2}$, porque se cumple que $\left(\dfrac{1}{2}\right)^4=\dfrac{1}{16}$.</li>
+<li>$\sqrt[3]{-8}=-2$, porque se cumple que $(-2)^3=-8$.</li>
+<li>$\sqrt[3]{-1}=-1$, porque se cumple que $(-1)^3=-1$.</li>
+<li>$\sqrt{-25}$, no existe en los números reales.</li>
+</ul>
+<aside class="nota"><strong>No olvide</strong>
+<p>El símbolo $\sqrt{\phantom{b}}$ se lee: “la raíz cuadrada de”.</p>
+<div class="formula">$$\sqrt{b}=\sqrt[2]{b}$$</div>
+</aside>
+<aside class="nota"><strong>Importante</strong>
+<p>El valor $\sqrt[3]{5}$, se lee: “la raíz cúbica de 5”.</p>
+</aside>
+
+<h3>5.1. Definición del exponente fraccionario</h3>
+<p>Sea</p>
+<div class="formula">$$a^{\frac{m}{n}}=\sqrt[n]{a^m}$$</div>
+<p>o en forma equivalente</p>
+<div class="formula">$$a^{\frac{m}{n}}=\left(\sqrt[n]{a}\right)^m$$</div>
+<p>donde $\dfrac{m}{n}$ es una fracción irreductible.</p>
+<h4>Ejemplos</h4>
+<p>1. Escribimos los siguientes radicales como potencias de exponentes fraccionarios.</p>
+<ul class="ejemplos">
+<li>$\sqrt[5]{3}=3^{\frac{1}{5}}$</li>
+<li>$\sqrt[4]{x^7}=x^{\frac{7}{4}}$</li>
+<li>$\sqrt[9]{4}^{\,13}=x^{\frac{13}{9}}$
+<p class="aviso">Errata del libro. La base del segundo miembro debe ser $4$, es decir, $\sqrt[9]{4}^{\,13}=4^{\frac{13}{9}}$.</p></li>
+<li>$\sqrt{x}=x^{\frac{1}{2}}$</li>
+<li>$\sqrt[3]{4}=4^{\frac{1}{3}}$</li>
+<li>$\sqrt[5]{\dfrac{1}{2}}=\left(\dfrac{1}{2}\right)^{\frac{1}{5}}$</li>
+</ul>
+<p>2. Escribimos las siguientes potencias como radicales.</p>
+<ul class="ejemplos">
+<li>$7^{\frac{1}{2}}=\sqrt{7}$</li>
+<li>$10^{\frac{2}{3}}=\sqrt[3]{10^2}=\sqrt[3]{100}$</li>
+<li>$3^{\frac{1}{4}}=\sqrt[4]{3^1}=\sqrt[4]{3}$</li>
+<li>$5^{-\frac{1}{2}}=\left(\dfrac{1}{5}\right)^{\frac{1}{2}}=\sqrt{\dfrac{1}{5}}$</li>
+<li>$4^{-\frac{2}{3}}=\left(\dfrac{1}{4}\right)^{\frac{2}{3}}=\sqrt[3]{\left(\dfrac{1}{4}\right)^2}=\sqrt[3]{\dfrac{1}{16}}$.</li>
+</ul>
+<aside class="nota"><strong>¡Cuidado!</strong>
+<p>Toda raíz de cero es igual a cero (independientemente del índice que tenga).</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt{0}=0$</li>
+<li>$\sqrt[3]{0}=0$</li>
+<li>$\sqrt[5]{0}=0$</li>
+<li>$\sqrt[4]{0}=0$</li>
+</ul>
+<p>Toda raíz de 1 es igual a 1 (independientemente del índice que tenga).</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt{1}=1$</li>
+<li>$\sqrt[4]{1}=1$</li>
+<li>$\sqrt[3]{1}=1$</li>
+<li>$\sqrt[5]{1}=1$</li>
+</ul>
+</aside>
+</section>
+
+<section id="t6">
+<h2>6. Propiedades de la radicación</h2>
+<aside class="nota"><strong>Importante</strong>
+<p>Ejemplos de radicación</p>
+<ul class="ejemplos">
+<li>$\sqrt{0}=0$</li>
+<li>$\sqrt{1}=1$</li>
+<li>$\sqrt{4}=2$</li>
+<li>$\sqrt{9}=3$</li>
+<li>$\sqrt{16}=4$</li>
+<li>$\sqrt{25}=5$</li>
+<li>$\sqrt{36}=6$</li>
+<li>$\sqrt{49}=7$</li>
+<li>$\sqrt{64}=8$</li>
+<li>$\sqrt{81}=9$</li>
+<li>$\sqrt{100}=10$</li>
+<li>$\sqrt{121}=11$</li>
+<li>$\sqrt{144}=12$</li>
+</ul>
+<ul class="ejemplos">
+<li>$\sqrt[3]{0}=0$</li>
+<li>$\sqrt[3]{1}=1$</li>
+<li>$\sqrt[3]{8}=2$</li>
+<li>$\sqrt[3]{27}=3$</li>
+<li>$\sqrt[3]{64}=4$</li>
+<li>$\sqrt[3]{125}=5$</li>
+<li>$\sqrt[3]{216}=6$</li>
+<li>$\sqrt[3]{343}=7$</li>
+</ul>
+<ul class="ejemplos">
+<li>$\sqrt[4]{0}=0$</li>
+<li>$\sqrt[4]{1}=1$</li>
+<li>$\sqrt[4]{16}=2$</li>
+<li>$\sqrt[4]{81}=3$</li>
+<li>$\sqrt[4]{256}=4$</li>
+</ul>
+</aside>
+<aside class="nota"><strong>No olvide</strong>
+<p><b>Regla de signos</b></p>
+<table>
+<tbody>
+<tr><td>$\sqrt[\text{par}]{+}=+$</td><td>$\sqrt[\text{impar}]{+}=+$</td></tr>
+<tr><td>$\sqrt[\text{par}]{-}=\text{no existe}$</td><td>$\sqrt[\text{impar}]{-}=-$</td></tr>
+</tbody>
+</table>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt{25}=5$</li>
+<li>$\sqrt[3]{27}=3$</li>
+<li>$\sqrt[3]{-8}=-2$</li>
+<li>$\sqrt{-9}=\text{no existe}$</li>
+</ul>
+</aside>
+
+<h3>Propiedad 1</h3>
+<div class="formula">$$\sqrt[n]{a}\cdot\sqrt[n]{b}=\sqrt[n]{ab}$$</div>
+<p>La multiplicación de dos raíces enésimas de igual índice es igual a la raíz enésima de la multiplicación de los radicandos.</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt[3]{3}\cdot\sqrt[3]{6}=\sqrt[3]{18}$</li>
+<li>$\sqrt[5]{2}\cdot\sqrt[5]{5}=\sqrt[5]{10}$</li>
+<li>$\sqrt[3]{3}\cdot\sqrt[3]{27}=\sqrt[3]{81}$</li>
+<li>$\sqrt{2x}\,\sqrt{3y}=\sqrt{2x\cdot 3y}=\sqrt{6xy}$</li>
+<li>$\sqrt{7\cdot 3}=\sqrt{7}\cdot\sqrt{3}$</li>
+<li>$\sqrt{8\cdot z}=\sqrt{8}\,\sqrt{z}$</li>
+</ul>
+
+<h3>Propiedad 2</h3>
+<div class="formula">$$\frac{\sqrt[n]{a}}{\sqrt[n]{b}}=\sqrt[n]{\frac{a}{b}}$$</div>
+<p>Para dividir radicales es necesario que tengan igual índice, así obtenemos un nuevo radical con el mismo índice y como radicando sería la división de los radicandos.</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\dfrac{\sqrt{7}}{\sqrt{5}}=\sqrt{\dfrac{7}{5}}$</li>
+<li>$\dfrac{\sqrt[3]{x}}{\sqrt[3]{5y}}=\sqrt[3]{\dfrac{x}{5y}}$</li>
+<li>$\dfrac{\sqrt[4]{32}}{\sqrt[4]{2}}=\sqrt[4]{\dfrac{32}{2}}=\sqrt[4]{16}=2$</li>
+<li>$\sqrt{\dfrac{1}{5}}=\dfrac{\sqrt{1}}{\sqrt{5}}=\dfrac{1}{\sqrt{5}}$</li>
+<li>$\sqrt[4]{\dfrac{a^3}{b^7}}=\dfrac{\sqrt[4]{a^3}}{\sqrt[4]{b^7}}$</li>
+</ul>
+
+<h3>Propiedad 3</h3>
+<div class="formula">$$\sqrt[n]{\sqrt[m]{a}}=\sqrt[nm]{a}$$</div>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt{\sqrt[3]{42}}=\sqrt[2\cdot 3]{42}=\sqrt[6]{42}$</li>
+<li>$\sqrt[3]{\sqrt[4]{3y^2}}=\sqrt[3\cdot 4]{3y^2}=\sqrt[12]{3y^2}$</li>
+<li>$\sqrt{\sqrt[3]{\dfrac{2}{5}}}=\sqrt[2\cdot 3]{\dfrac{2}{5}}=\sqrt[6]{\dfrac{2}{5}}$</li>
+<li>$\sqrt{\sqrt{5}}=\sqrt[2\cdot 2]{5}=\sqrt[4]{5}$</li>
+</ul>
+<aside class="nota"><strong>Dato curioso</strong>
+<p>La sexta operación, la radicación, se expresa con $\sqrt{\phantom{b}}$. Este símbolo es una variante de la letra r, primera de la palabra latina <em>radix</em>, que significa raíz. Fue introducida por Christoph Rudolff en 1525.</p>
+</aside>
+<aside class="nota"><strong>Importante</strong>
+<ul class="ejemplos">
+<li>$\sqrt{8}=\sqrt{4\cdot 2}=\sqrt{4}\cdot\sqrt{2}=2\sqrt{2}$</li>
+<li>$\sqrt{48}=\sqrt{16\cdot 3}\;\sqrt{16}\cdot\sqrt{3}=4\sqrt{3}$
+<p class="aviso">Errata del libro. Falta un signo igual, debe ser $\sqrt{48}=\sqrt{16\cdot 3}=\sqrt{16}\cdot\sqrt{3}=4\sqrt{3}$.</p></li>
+<li>$\sqrt{72}=\sqrt{36\cdot 2}=\sqrt{36}\cdot\sqrt{2}=6\sqrt{2}$</li>
+</ul>
+</aside>
+
+<h3>Propiedad 4</h3>
+<div class="formula">$$\begin{aligned}\sqrt[n]{a^n}&amp;=a;&amp;&amp;\text{si } n \text{ es impar}\\ \sqrt[n]{a^n}&amp;=|a|;&amp;&amp;\text{si } n \text{ es par}\end{aligned}$$</div>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt[3]{x^3}=x$</li>
+<li>$\sqrt[5]{2^5}=2$</li>
+</ul>
+<aside class="nota"><strong>¡Cuidado!</strong>
+<div class="formula">$$\sqrt{a+b}\ne\sqrt{a}+\sqrt{b}$$</div>
+<h4>Ejemplo</h4>
+<p>Si $a$ es igual a 9 y $b$ es igual a 16, entonces vemos el error.</p>
+<p>$\sqrt{9+16}\overset{?}{=}\sqrt{9}+\sqrt{16}$</p>
+<p>$\sqrt{25}\overset{?}{=}3+4$</p>
+<p>$5\ne 7$</p>
+</aside>
+
+<h3>Caso particular</h3>
+<div class="formula">$$\sqrt[nk]{x^{mk}}=\sqrt[n]{x^m}$$</div>
+<p class="aviso">El libro no indica la condición. Si $k$ es par, la igualdad se asegura solo para $x\ge 0$. Por ejemplo, $\sqrt[6]{x^{10}}=\sqrt[3]{x^5}$ falla con $x=-1$, porque da $1$ y $-1$.</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt[12]{x^9}=\sqrt[4]{x^3}$</li>
+<li>$\sqrt[25]{x^{10}}=\sqrt[5]{x^2}$</li>
+<li>$\sqrt[6]{x^{10}}=\sqrt[3]{x^5}$</li>
+<li>$\sqrt[20]{x^{32}}=\sqrt[5]{x^8}$</li>
+</ul>
+
+<aside class="nota"><strong>Importante</strong>
+<p><b>Situaciones particulares.</b></p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt{2}\cdot\sqrt{2}=\sqrt{2}^{\,2}=2$</li>
+<li>$\sqrt{2}^{\,3}=\underbrace{\sqrt{2}\cdot\sqrt{2}}_{2}\cdot\sqrt{2}=2\sqrt{2}$</li>
+<li>$\sqrt{2}^{\,5}=\sqrt{2}^{\,4}\cdot\sqrt{2}^{\,1}=2^2\cdot\sqrt{2}\;\to\;4\sqrt{2}$</li>
+<li>$\sqrt[3]{3}^{\,4}=\sqrt[3]{3}^{\,3}\cdot\sqrt[3]{3}^{\,1}=3\sqrt[3]{3}$</li>
+</ul>
+</aside>
+<aside class="nota"><strong>Observación</strong>
+<p>Con frecuencia es útil combinar radicales en una expresión.</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$2\sqrt{3}+5\sqrt{3}=7\sqrt{3}$</li>
+<li>$\sqrt{32}+\sqrt{200}=\sqrt{16\cdot 2}+\sqrt{100\cdot 2}=\sqrt{16}\,\sqrt{2}+\sqrt{100}\cdot\sqrt{2}$<br>$\to\;4\sqrt{2}+10\sqrt{2}=14\sqrt{2}$</li>
+<li>$\sqrt{25b}-\sqrt{b^3}=\sqrt{25b}-\sqrt{b^2\cdot b}=\sqrt{25}\,\sqrt{b}-\sqrt{b^2}\,\sqrt{b}$</li>
+</ul>
+</aside>
+<aside class="nota"><strong>No olvide</strong>
+<p><b>Ejemplos de racionalizar</b></p>
+<ul class="ejemplos">
+<li>$\dfrac{1}{\sqrt{2}}=\dfrac{1}{\sqrt{2}}\cdot\dfrac{\sqrt{2}}{\sqrt{2}}=\dfrac{\sqrt{2}}{\sqrt{2}^{\,2}}=\dfrac{\sqrt{2}}{2}$</li>
+<li>$\dfrac{3}{\sqrt{5}}=\dfrac{3}{\sqrt{5}}\cdot\dfrac{\sqrt{5}}{\sqrt{5}}=\dfrac{3\sqrt{5}}{\sqrt{5}^{\,2}}=\dfrac{3\sqrt{5}}{5}$</li>
+<li>$\dfrac{6}{\sqrt{3}}=\dfrac{6}{\sqrt{3}}\cdot\dfrac{\sqrt{3}}{\sqrt{3}}=\dfrac{6\sqrt{3}}{\sqrt{3}^{\,2}}=\dfrac{6\sqrt{3}}{3}$<br>$2\sqrt{3}$
+<p class="aviso">Errata del libro. Falta el signo igual antes del resultado, debe ser $\dfrac{6\sqrt{3}}{3}=2\sqrt{3}$.</p></li>
+</ul>
+</aside>
+
+<article class="ej" id="a8">
+<h3>Aplicación 8</h3>
+<div class="enunciado">
+<p>Reduzca la siguiente expresión:</p>
+$$\frac{\sqrt{x}\,\sqrt{x^3}}{x}+\frac{\sqrt[3]{x}\,\sqrt[3]{x^5}}{x};\; x\gt 0.$$
+</div>
+<details><summary>Ver resolución</summary>
+<p>De la expresión, tenemos</p>
+$$\frac{\sqrt{x}\,\sqrt{x^3}}{x}+\frac{\sqrt[3]{x}\,\sqrt[3]{x^5}}{x}=\frac{\sqrt{x\cdot x^3}}{x}+\frac{\sqrt[3]{x\cdot x^5}}{x}$$
+$$\frac{\sqrt{x}\,\sqrt{x^3}}{x}+\frac{\sqrt[3]{x}\,\sqrt[3]{x^5}}{x}=\frac{\sqrt{x^4}}{x}+\frac{\sqrt[3]{x^6}}{x}=\frac{x^2}{x^1}+\frac{x^2}{x^1}$$
+$$\therefore\;\frac{\sqrt{x}\,\sqrt{x^3}}{x}+\frac{\sqrt[3]{x}\,\sqrt[3]{x^5}}{x}=x^{2-1}+x^{2-1}=x^1+x^1=2x$$
+</details>
+</article>
+
+<h3>6.1. Otras propiedades</h3>
+<p class="aviso">El libro no indica condiciones para estas propiedades. Para asegurar las igualdades con índices pares, y para que la solución de la propiedad c sea única, se toman bases positivas.</p>
+<p><b>a.</b></p>
+<div class="formula">$$a\sqrt[n]{b}=\sqrt[n]{a^n b}$$</div>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$3\sqrt[4]{x}=\sqrt[4]{3^4\cdot x}=\sqrt[4]{81x}$</li>
+<li>$2\sqrt[4]{3}=\sqrt[4]{2^4\cdot 3}=\sqrt[4]{16\cdot 3}=\sqrt[4]{48}$</li>
+<li>$x\sqrt[7]{x^3}=\sqrt[7]{x^7\cdot x^3}=\sqrt[7]{x^{10}}$</li>
+</ul>
+<p><b>b.</b></p>
+<div class="formula">$$\sqrt[m]{x^a\,\sqrt[n]{x^b\,\sqrt[p]{x^c}}}=\sqrt[mnp]{x^{(an+b)p+c}}$$</div>
+<p>(En el libro, unos arcos sobre el radical indican el orden de las operaciones con los exponentes y los índices: $\times$, $+$, $\times$, $+$).</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$\sqrt[3]{x^2\,\sqrt[5]{x^4\,\sqrt[3]{x^7}}}=\sqrt[3\cdot 5\cdot 3]{x^{(2\cdot 5+4)3+7}}=\sqrt[45]{x^{49}}$</li>
+<li>$\sqrt[5]{x^2\,\sqrt[3]{x^{11}}}=\sqrt[5\cdot 3]{x^{2\cdot 3+11}}=\sqrt[15]{x^{17}}$</li>
+</ul>
+<p><b>c.</b></p>
+<div class="formula">$$x^{x^{x^{\cdot^{\cdot^{\cdot^{x^n}}}}}}=n\;\to\;x=\sqrt[n]{n}$$</div>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$x^{x^{x^5}}=5\;\to\;x=\sqrt[5]{5}$</li>
+<li>$x^{x^6}=6\;\to\;x=\sqrt[6]{6}$</li>
+<li>$x^{x^{x^{x^{x^{12}}}}}=12\;\to\;x=\sqrt[12]{12}$</li>
+</ul>
+<aside class="nota"><strong>Importante</strong>
+<p><b>Radicales semejantes</b></p>
+$$\underbrace{\overbrace{2\sqrt[3]{4}\;;\;7\sqrt[3]{4}}^{\text{igual índice}}}_{\text{igual radicando}}$$
+<p>Los siguientes radicales no son semejantes.</p>
+$$\overbrace{2\sqrt[3]{4}\;;\;2\sqrt[5]{4}}^{\text{diferentes índices}}$$
+</aside>
+<aside class="nota"><strong>No olvide</strong>
+<p><b>Suma y resta de radicales</b></p>
+<p>Para sumar o restar radicales se necesita que estos sean semejantes.</p>
+<h4>Ejemplos</h4>
+<ul class="ejemplos">
+<li>$2\sqrt[3]{4}+7\sqrt[3]{4}=9\sqrt[3]{4}$</li>
+<li>$8\sqrt{2}+17\sqrt{2}=25\sqrt{2}$</li>
+<li>$16\sqrt[3]{2}-5\sqrt[3]{2}=11\sqrt[3]{2}$</li>
+</ul>
+</aside>
+
+<article class="ej" id="a9">
+<h3>Aplicación 9</h3>
+<div class="enunciado">
+<p>Se tiene la igualdad $\sqrt[3]{4^{2x-1}}=16$. Determine el valor de $\sqrt{4x-5}$.</p>
+</div>
+<details><summary>Ver resolución</summary>
+<p>Debemos tener en cuenta lo siguiente:</p>
+$$b^x=b^y\;\to\;x=y$$
+<p>De la expresión, tenemos</p>
+$$\sqrt[3]{4^{2x-1}}=16$$
+$$\sqrt[3]{\left(2^2\right)^{2x-1}}=16$$
+$$\sqrt[3]{2^{4x-2}}=16$$
+$$2^{\frac{4x-2}{3}}=2^4\;\to\;\frac{4x-2}{3}=4$$
+$$4x-2=12\;\to\;4x=14$$
+<p>Nos piden</p>
+$$\sqrt{4x-5}=\sqrt{14-5}\;\to\;\sqrt{4x-5}=\sqrt{9}$$
+$$\therefore\;\sqrt{4x-5}=3$$
+</details>
+</article>
+
+<article class="ej" id="a10">
+<h3>Aplicación 10</h3>
+<div class="enunciado">
+<p>Si $x\in\mathbb{Z}$ y verifica $x^{-\frac{2}{x}}=\dfrac{1}{2}$, calcule el mayor valor de $x$.</p>
+</div>
+<details><summary>Ver resolución</summary>
+<p>Del dato, tenemos</p>
+$$x^{-\frac{2}{x}}=\frac{1}{2}$$
+<p>Elevamos a la $\dfrac{1}{2}$.</p>
+$$\left(x^{-\frac{\cancel{2}}{x}}\right)^{\frac{1}{\cancel{2}}}=\left(\frac{1}{2}\right)^{\frac{1}{2}}$$
+$$x^{-\frac{1}{x}}=\left(\frac{1}{2}\right)^{\frac{1}{2}}$$
+$$\left(\frac{1}{x}\right)^{\frac{1}{x}}=\left(\frac{1}{2}\right)^{\frac{1}{2}}$$
+$$\frac{1}{x}=\frac{1}{2}$$
+$$\therefore\;x=2$$
+<p class="aviso">Error del libro. También cumple $x=4$, porque $4^{-\frac{2}{4}}=4^{-\frac{1}{2}}=\dfrac{1}{2}$. La ecuación equivale a $x^2=2^x$ para $x\gt 0$, cuyas soluciones enteras positivas son $2$ y $4$, así que el mayor valor es $4$, no $2$. El paso que pierde esa solución es igualar las bases, ya que $\left(\dfrac{1}{4}\right)^{\frac{1}{4}}=\left(\dfrac{1}{2}\right)^{\frac{1}{2}}$.</p>
+</details>
+</article>
+
+<aside class="nota"><strong>Actividad recreativa</strong>
+<p>En el siguiente cuadrado mágico todos los números que aparecen son potencias de base 2. Escríbelos como potencia y comprueba que el producto de las filas, columnas y diagonales da lugar a un mismo número. ¿Cuál es el número? ¿Qué número debe aparecer en el lugar de la interrogación para que sea de verdad un cuadrado mágico multiplicativo?</p>
+<table>
+<tbody>
+<tr><td>$16$</td><td>$\dfrac{1}{2}$</td><td>$1$</td></tr>
+<tr><td>$\dfrac{1}{8}$</td><td>$2$</td><td>?</td></tr>
+<tr><td>$4$</td><td>$8$</td><td>$\dfrac{1}{4}$</td></tr>
+</tbody>
+</table>
+</aside>
+</section>
+
+<section id="resumen">
+<h2>Resumen de radicación</h2>
+<table class="resumen">
+<thead><tr><th>Propiedad</th><th>Fórmula</th><th>Condición</th></tr></thead>
+<tbody>
+<tr><th>Definición</th><td>$\sqrt[n]{a}=b \;\leftrightarrow\; a=b^n$</td><td>Si $n$ es par, $a\ge 0$ y $b\ge 0$</td></tr>
+<tr><th>Raíz de un producto</th><td>$\sqrt[n]{ab}=\sqrt[n]{a}\,\sqrt[n]{b}$</td><td>Si $n$ es par, $a\ge 0$ y $b\ge 0$</td></tr>
+<tr><th>Raíz de un cociente</th><td>$\sqrt[n]{\dfrac{a}{b}}=\dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}$</td><td>$b\neq 0$.<br>Si $n$ es par, $a\ge 0$ y $b\gt 0$</td></tr>
+<tr><th>Raíz de una raíz</th><td>$\sqrt[n]{\sqrt[m]{b}}=\sqrt[nm]{b}$</td><td>Si $n$ o $m$ es par, $b\ge 0$</td></tr>
+<tr><th>Raíz de una potencia, $n$ impar</th><td>$\sqrt[n]{a^n}=a$</td><td>Cualquier $a$ real</td></tr>
+<tr><th>Raíz de una potencia, $n$ par</th><td>$\sqrt[n]{a^n}=|a|$</td><td>Cualquier $a$ real</td></tr>
+</tbody>
+</table>
+</section>
+
+</body></html>
